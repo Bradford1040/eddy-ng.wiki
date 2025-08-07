@@ -1,3 +1,4 @@
+# Macros-Safety
 
 Unlike many other probes, Eddy current probes are able to take a direct sensor reading instead of needing to move up/down in order to "trigger" a sensor. There are two requirements:
 
@@ -94,3 +95,4 @@ gcode:
     _Z_TILT_ADJUST horizontal_move_z=2
     RESTORE_GCODE_STATE NAME=STATE_Z_TILT
 `
+

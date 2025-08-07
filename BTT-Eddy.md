@@ -1,3 +1,4 @@
+# BTT-Eddy
 `eddy-ng` supports the BTT Eddy well. Because of the compact size of the Eddy, it's easier to use it on many toolheads. The downside is that the compact coil size makes it more difficult to calibrate, especially for tap. However, once calibrated, it works very well.
 
 Setting up `eddy-ng` requires you to be familiar with and comfortable with rebuilding Klipper firmware, flashing Klipper firmware to a device, and editing your Klipper configuration.

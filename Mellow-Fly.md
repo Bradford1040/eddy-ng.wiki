@@ -1,3 +1,4 @@
+# Mellow-Fly
 Mellow toolboards such as the SHT36 are supported by `eddy-ng`. These "Pro" versions have a built-in LDC1612 sensor and connect via USB or CAN.
 
 ## Preface
@@ -85,3 +86,4 @@ Explanation:
 - Ensure your CANBus network is properly terminated with 120Ω resistors at both ends for reliable operation. You should measure 60Ω across H&L when the printer is off and everything is connected.
 
 ---
+

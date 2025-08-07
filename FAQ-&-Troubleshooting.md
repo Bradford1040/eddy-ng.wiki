@@ -1,3 +1,4 @@
+# FAQ-&-Troubleshooting
 # Setup and Installation FAQ
 
 ## Error on startup: `"mcu 'eddy': Unknown command: ldc1612_ng_start_stop".`
@@ -90,4 +91,5 @@ This often happens after a `QUAD_GANTRY_LEVEL` aborts due to increasing offset v
 that error is reported doesn't seem to go through the normal command error paths. A `RESTART` is required.
 (TODO: add a `PROBE_EDDY_NG_STOP_SAMPLING`) If you see this and there wasn't an aborted QGL or bed mesh,
 please file a bug.
+
 

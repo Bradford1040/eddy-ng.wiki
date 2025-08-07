@@ -13,6 +13,10 @@ Known good working mounts are listed below, but many others will as well.
     * [HVFdesigns' nice minimal SV08 mount](https://makerworld.com/en/models/972760#profileId-944824)
     * [Vlad's hacky mount (probably not preferred any more)](https://www.printables.com/model/1147774-sovol-sv08-btt-eddy-mount-for-tap)
 
+Known good working mounts:
+  * ZeroG Mercury One E34M1 Eva 3
+    * [jon-harper EVA 3 for Mercury One](https://github.com/jon-harper/E34M1/blob/main/STL/abl/abl_eddy.stl)
+
 ## Software Installation
 
 Warning: Installation assumes you did _not_ have an Eddy configured already. If you had a BTT Eddy configuration without eddy-ng, make sure you:

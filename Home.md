@@ -38,4 +38,5 @@ You can also file issues in [this `eddy-ng` github repo](https://github.com/Brad
 It should work with other probes with additional configuration, some of which will need to be made in the code and some that can be made in config files.
 
 --------
+Special thanks to Vladimir Vukicevic aka [vvuk](https://github.com/vvuk) of GitHub for original creation! 
 
